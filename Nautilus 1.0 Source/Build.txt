@@ -1,0 +1,13 @@
+Tern runtime source | offline field test
+Use an isolated Nuclear Option 0.35 Mono copy with BepInEx and Blueprinter.
+In PowerShell, with .NET SDK installed, run
+    ./Build.ps1 -Game 'C:/path/to/isolated/player'
+The output Nautilus.dll is local. This script does not install it.
+The unchanged art bundle is included in the field test ZIP.
+
+To edit the drone change TernModel.py, then run
+    python TernModel.py
+    python ExportTern.py
+Rebuilding Tern meshes or the GLB requires NumPy, Pillow and the Windows Impact font.
+Tern.bin is embedded into the runtime. Tern.glb is for inspection and editing.
+The game does not load GLB files. The probe and player automation stay in the lab.

@@ -1,0 +1,1 @@
+nose,cockpit_F,cockpit_R,Nautilus,fuselage_R,tail,vstab1,vstab2,rudder,intake_R,intake_L,wingroot_FR,wingroot_FL,wingroot_RR,wingroot_RL,wingtip_R,wingtip_L,elevator_R,elevator_L,wing1_R,wing1_L,wing2_R,wing2_L,flap_R,flap_L,aileron_R,aileron_L
